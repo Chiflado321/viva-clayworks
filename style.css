@@ -162,10 +162,12 @@ nav ul { display:flex; justify-content: center; gap: 36px; }
 .button{ 
 	display: inline-block;
 	color: white;
-	padding: 10px 18px;
+	padding: 12px 32px;
 	background-color: #D2A751;
 	text-decoration: none;
 	font-weight: bold;
+	border: none;
+	border-radius: 11px;
  }
 
  .button-primary{
@@ -186,7 +188,14 @@ nav ul { display:flex; justify-content: center; gap: 36px; }
 	background-color: #222222;
 	color: white;
 }
-
+.button-orange {
+	background-color: #D96733;
+	color: #222222;
+	font-size: 20px;
+}
+.button-orange:hover {
+	background-color: #C2582A; 
+}
 
 .rise-burst { 
 width: 120px;
@@ -211,6 +220,16 @@ width: 120px;
 
 
 /* GENERAL */
+
+.footer-list {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 24px 0;
+}
+.footer-list a {
+	font-size: 16px;
+	color: #FFFFFF;
+}
 
 .hours-list{
 	list-style: none;
@@ -254,7 +273,10 @@ width: 120px;
 .footer-icon{
 	margin-right: 10px;
 }
-
+.newsletter {
+	display: flex;
+	gap: 16px;
+}
 /************ CONTACT **************/
 
 .contact-form{
@@ -264,7 +286,12 @@ width: 120px;
 }
 
 .input-text, .input-message{
-	width: 100%;
+	flex-grow: 1;
+	max-width: 410px;
+	font-size: 20px;
+	padding: 10px 16px;
+	border: none;
+	border-radius: 11px;
 }
 
 .field-wide{
@@ -311,6 +338,7 @@ width: 120px;
 	.nav-link {display: none;}
 	.hamburger { display:flex; }
 
+	.newsletter { flex-direction: column; }
 	.contact-form { grid-template-columns: 1fr; }
 	.field-wide { grid-column: 1/2; }
 	.form-submit { grid-column: 1/2; }
