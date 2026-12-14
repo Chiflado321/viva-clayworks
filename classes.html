@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head><!-- The head is a container for information ABOUT the page.
+           Nothing in here appears on the page. The browser reads it, the visitor never sees it. -->
+
+	<!-- Which character set to use. Leave this out and apostrophes turn into garbage. -->
+	<meta charset="utf-8">
+	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
+	<title>Viva Clayworks | Pottery Nights, classes, and local ceramics in Edmonton</title>
+
+	<!-- STYLES -->
+	<!-- STEP 1: your two stylesheet links go here -->
+
+
+	<link rel="stylesheet" href="normalize.css"> <!-- This is to NORMALIZE browser default -->
+	<link rel="stylesheet" href="layout.css">  <!-- This controls our structure and LAYOUT -->
+	<link rel="stylesheet" href="style.css">  <!-- This is to where we add all the STYLING to the elements of the page -->
+
+
+	<!-- FONTS -->
+	<!-- STEP 2: your Google Fonts links go here -->
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body><!-- The body holds everything the visitor actually SEES. -->
+
+	<!-- HEADER: the strip along the top. It is the same on every page of the site,
+	     which is why it lives outside <main>. -->
+	<header>
+		<!-- LOGO -->
+		<a href="index.html" class="header-title">Viva Clayworks</a>
+
+		<!-- NAVIGATION: a menu is a LIST of related links, so it is marked up as a ul with li inside.
+		     CSS takes the bullets off later, but underneath it stays a list, because that is what it is. -->
+		<nav>
+			<ul>
+				<li><a class = "nav-link" href="classes.html">Classes and Workshops</a></li>
+				<li><a class = "nav-link" href="events.html">Events</a></li>
+				<li><a class = "nav-link" href="shop.html">Shop</a></li>
+				<li><a class = "nav-link" href="visit.html">Visit</a></li>
+			</ul>
+		</nav>
+
+		<!-- The # in this href jumps to the element with id="visit" further down THIS page,
+		     instead of opening a different page. -->
+		<a class="button button-primary header-button" href="shop.html#">Book a pottery night</a>
+		<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+		</div>
+	</header>
+
+	<!-- MAIN: everything between the header and the footer. This is the part that is
+	     actually THIS page. One <main> per page. -->
+	<main>
+
+		<!-- SECTION: one horizontal band of the page. Look at the mockup: every time the
+		     background colour changes, a new section starts. This page has five. -->
+
+		<!-- HERO SECTION: the first thing a visitor sees. -->
+		<section class="section-padding background-texture">
+			<div class="container">
+				<div class="row">
+					<div class="col col-lg-6 col-md-12 col-sm-12">
+						<h1 class="hero-title">Warm, welcoming, and Muddy</h1>
+						<p class="hero-intro">Pottery nights, private group events, and a shop full of ceramics made locally all just off White Avenue.</p>
+						<div class="button-group">
+							<a class="button button-primary" href="classes.html">Book a Pottery Night</a>
+							<a class="button button-secondary" href="classes.html">Explore Classes</a>
+						</div>
+					</div>
+
+					<div class="col col-lg-6 col-md-12 col-sm-12">
+						<img src="images/hero-pots.jpg" class="hero-img" alt="Overhead view of handmade ceramic vases and pots">
+					</div>
+				</div><!-- ROW ENDS -->
+
+			</div>
+
+		</section>
+
+
+		<!-- WHAT BRINGS YOU IN SECTION: three cards -->
+		<section class="section-padding background-cream">
+			<div class="container ">
+				<div class="row ">
+					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<h2>What brings you in?</h2>
+					</div>
+				</div>
+				<div class="row">
+					<!-- CARD 1 -->
+					<div class="col col-lg-4 col-md-6 col-sm-12 card-col">
+						<div class="card">
+							<img src="images/pot-in-bowl.jpg" class="card-img" alt="A small pot sitting in bowl">
+							<div class="card-body">
+								<h3>Pottery Night</h3>
+								<p>A 90 minute guided class on the wheel. You will take home your finished piece.</p>
+								<p><strong>$75</strong> | Sat & Sun</p>
+								<a class="button button-primary" href="classes.html">Book a Pottery Night</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- CARD 2 -->
+					<div class="col col-lg-4 col-md-6 col-sm-12 card-col">
+						<div class="card">
+							<img src="images/hands-sculpting.jpg" class="card-img" alt="Hands sculpting a bowl">
+							<div class="card-body">
+								<h3>Six week wheel class</h3>
+								<p>Three hours a week for six weeks. Learn the fundamentals and more.</p>
+								<p><strong>$280</strong> | Mon - Sat</p>
+								<a class="button button-secondary" href="classes.html">Join the waitlist</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- CARD 3 -->
+					<div class="col col-lg-4 col-md-6 col-sm-12 card-col">
+						<div class="card">
+							<img src="images/pots-on-a-shelf.jpg" class="card-img" alt="Pots on a shelf">
+							<div class="card-body">
+								<h3>Private Events</h3>
+								<p>Birthdays, team building, get-togethers, hand building or on the wheel.</p>
+								<p><strong>Studio to yourselves</strong></p>
+								<a class="button button-primary" href="events.html">Plan an event</a>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</section>
+
+
+		<!-- SHOP PREVIEW SECTION: four products -->
+		<section class="section-padding background-texture">
+			<div class="container">
+				<div class = "row">
+					<div class="col col-lg-12 col-md-12 col-sm-12 card-col">
+						<h2>Custom Firing</h2>
+					</div>
+				</div>
+
+
+				</div>
+			</div>
+		</section>
+
+
+		<!-- VISIT US SECTION. The id="visit" is what the Visit Us buttons jump to.
+		     An id can only be used once per page. A class can be used as often as you like. -->
+		<section id="policies" class="section-padding background-cream">
+			<div class="container">
+			<!-- ROW -->
+				<div class="row row-allign-center">
+					
+					<!-- left -->
+					<div class="col col-lg-6 col-md-12 col-sm-12">
+						<h2 >Policies</h2>
+					</div>
+
+				</div>
+			</div>
+
+		</section>
+
+
+	<!-- FOOTER -->
+	<footer class="section-padding background-dark">
+
+		<div class="container">
+			<div class="row">
+				
+				<!-- Newsletter -->
+				<div class="col col-lg-6 col-md-12 col-sm-12">
+					<h2>Join our newsletter</h2>
+					<p>Workshops, class spots, new shop pieces all are announced on the newsletter.</p>
+
+					<h4>Email</h4>
+					<div class="newsletter">
+						<input type="Email" id="newsletter" class="input-text" placeholder="youremail@example.ca">
+						<input type="submit" id="Subscribe" class="button button-orange">
+					</div>
+				</div>
+
+				<!-- Studio links -->
+				<div class="col col-lg-3 col-md-6 col-sm-12 footer-col">
+					<h3>Studio</h3>
+					<ul class="footer-list">
+						<li><a href="classes.html">Classes and Workshops</a></li>
+						<li><a href="events.html">Events</a></li>
+						<li><a href="shop.html">Shop</a></li>
+						<li><a href="index.html#visit">Visit</a></li>
+					</ul>
+				</div>
+
+				<!-- Contact -->
+				<div class="col col-lg-3 col-md-6 col-sm-12 footer-col">
+					<h3>Contact</h3>
+					<ul class="footer-list">
+						<li><a href="tel:7804130118">780-413-0118</a></li>
+						<li><a href="mailto:info@vivaclayworks.com">info@vivaclayworks.com</a></li>
+						<li><a href="#">Instagram</a></li>
+					</ul>
+					<h4>10125 81 Avenue<br>Edmonton, AB<br>T6E 1W9</h4>
+				</div>
+				</div>
+
+			</div>
+		</div>
+
+	</footer>
+</body>
+</html>
