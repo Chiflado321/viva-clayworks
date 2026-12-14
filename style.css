@@ -23,6 +23,7 @@ header {
 
 /* BACKGROUNDS */
 
+.background-white { background-color: #FFFFFF; }
 .background-cream { background-color: #EFEAE1; }
 .background-dark { background-color: #222222; color: #FFFFFF }
 .background-texture { 
@@ -118,6 +119,7 @@ nav ul { display:flex; justify-content: center; gap: 36px; }
 }
 
 .card-img{
+	display: block;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
@@ -217,6 +219,53 @@ width: 120px;
 	text-align: center;
 }
 
+.price-card {
+	height: 100%;
+	background-image: url(images/clay-texture.jpg);
+	border: 2px solid #222222;
+	border-radius: 16px;
+	padding: 40px 48px;
+}
+.price-card-green { 
+	border-color: #2E5E4E;
+}
+
+.plain-list {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 40px 0;
+	font-size: 18px;
+}
+
+.card-img-frame {
+	height: 300px;
+	background-color: #C4C4C4;
+	border-radius: 17px;
+	overflow: hidden;
+}
+.card-img-frame img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+/***************** classes page *************/
+
+.inline-row {
+	display: flex;
+	align-items: baseline; 
+	gap: 12px;
+}
+
+.notice {
+	display: inline-block;
+	background-color: rgba(218, 154, 83, 0.5);
+	border-radius: 10px;
+	padding: 12px 4px;
+	margin: 8px 0 32px;
+}
+
+
 /************ ABOUT PAGE**************/
 
 .about-hero-img{
@@ -243,7 +292,7 @@ width: 120px;
 .product-img {
 	width: 100%;
 	aspect-ratio: 1 / 1;
-	border-radius: 17px;
+	border-radius: 16px;
 	margin-bottom: 24px;
 	object-fit: cover;
 }
@@ -287,7 +336,7 @@ width: 120px;
 	flex-direction: column;
 	background-image: url(images/clay-texture.jpg);
 	/*background-color: #FFFFFF;*/
-	border-radius: 17px;
+	border-radius: 16px;
 	height: 100%;	
 	/*gap: 24px;*/
 	overflow: hidden;
