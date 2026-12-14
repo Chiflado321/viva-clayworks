@@ -2,8 +2,8 @@
 html {box-sizing: border-box;}
 *,*:before, *:after {box-sizing: inherit;}
 
-body { font-family: "Space Grotesk",sans-serif; 
-	background-color: #FFF4E2;}
+body { font-family: "Chivo",sans-serif; 
+	background-color: #FFFFFF;}
 
 img { max-width: 100%; }
 
@@ -15,10 +15,11 @@ header {
 	justify-content: space-between;
 }
 
-.logo{
-	width: 26px;
-	color: #222222; 
- }
+.header-title {
+	font-size: 26px;
+	color: #222222;
+	text-decoration: none;
+}
 
 /* BACKGROUNDS */
 
@@ -75,7 +76,7 @@ p {
 
 .testimonial h3,
 .testimonial p {
-	font-family: 'Space Mono', monospace;
+	font-family: 'Chivo', monospace;
 }
 
 
@@ -217,6 +218,25 @@ width: 120px;
 	bottom: -10%;
 	left: -15%;
 }
+/******************** SHOP PREVIEW  ******************/
+.product { margin-top: 24px; }
+
+.product-link { 
+	color: #222222; 
+	text-decoration: none; }
+
+.product-img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	border-radius: 17px;
+	margin-bottom: 24px;
+	object-fit: cover;
+}
+
+.placeholder { background-color: #C4C4C4; }
+
+.product-name { text-decoration: underline; }
+
 
 
 /* GENERAL */
@@ -250,8 +270,16 @@ width: 120px;
 .card{
 	display: flex;
 	flex-direction: column;
+	background-image: url(images/clay-texture.jpg);
+	/*background-color: #FFFFFF;*/
+	border-radius: 17px;
 	height: 100%;	
-	gap: 24px;
+	/*gap: 24px;*/
+	overflow: hidden;
+}
+
+.card-col{
+	margin-bottom: 40px;
 }
 
 .card-border{
@@ -268,6 +296,13 @@ width: 120px;
 	flex-grow: 1;
 }
 
+.card-body {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	flex-grow: 1;
+	padding: 24px;
+}
 
 /*************** FOoTER ***********/
 .footer-icon{
@@ -333,7 +368,7 @@ width: 120px;
 	.paragraph-large { font-size: 24px; }
 	.section-padding { padding: 40px 0; }
 	header { padding:16px 6% }
-	.logo { width:104px }
+	.header-title { font-size: 22px; }
 	nav { display:none; }
 	.nav-link {display: none;}
 	.hamburger { display:flex; }
