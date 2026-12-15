@@ -35,14 +35,14 @@
 	     which is why it lives outside <main>. -->
 	<header>
 		<!-- LOGO -->
-		<a href="events.html" class="header-title">Viva Clayworks</a>
+		<a href="index.html" class="header-title">Viva Clayworks</a>
 
 		<!-- NAVIGATION: a menu is a LIST of related links, so it is marked up as a ul with li inside.
 		     CSS takes the bullets off later, but underneath it stays a list, because that is what it is. -->
 		<nav>
 			<ul>
 				<li><a class = "nav-link" href="classes.html">Classes and Workshops</a></li>
-				<li><a class = "nav-link" href="events.html">Events</a></li>
+				<li><a class = "nav-link" href="events.html"><strong>Events</strong></a></li>
 				<li><a class = "nav-link" href="shop.html">Shop</a></li>
 				<li><a class = "nav-link" href="visit.html">Visit</a></li>
 			</ul>
@@ -135,6 +135,10 @@
 		<section class="section-padding background-white">
 			<div class="container">
 				<div class = "row">
+					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<h2>Pick your format</h2>
+						<p>Not sure? Tell us about your group and we&rsquo;ll recommend the one for you.</p>
+					</div>
 
 					<div class="col col-lg-6 col-md-12 col-sm-12">
 						<div class="price-card price-card-green">
@@ -172,7 +176,7 @@
 
 						<form class="contact-form">
 							<div class="field">
-								<label for="YourName">Your Name</label>
+								<label for="YourName">Your name</label>
 								<input type="text" id="YourName" class="input-text">
 							</div>
 							<div class="field">
@@ -181,7 +185,7 @@
 							</div>
 							<div class="field">
 								<label for="Email">Email</label>
-								<input type="text" id="Email" class="input-text">
+								<input type="email" id="Email" class="input-text">
 							</div>
 							<div class="field">
 								<label for="Phone">Phone</label>
@@ -192,21 +196,21 @@
 								<input type="text" id="GroupSize" class="input-text">
 							</div>
 							<div class="field">
-								<label for="PrefferedDates">PrefferedDates</label>
-								<input type="text" id="PrefferedDates" class="input-text">
+								<label for="PreferredDates">Preferred Dates</label>
+								<input type="text" id="PreferredDates" class="input-text">
 							</div>
 							<div class="field field-wide">
 								<label for="Format">Format</label>
-								<input value="Wheel throwing" class="button-primary">
-								<input value="Hand Building" class="button-secondary">
-								<input value="Unsure" class="button-secondary">
+								<input value="Wheel throwing" class="button button-primary">
+								<input value="Hand Building" class="button button-secondary">
+								<input value="Unsure" class="button button-secondary">
 							</div>
 							<div class="field field-wide">
-								<label for="AnythingElse">AnythingElse</label>
+								<label for="AnythingElse">Anything else</label>
 								<textarea id="AnythingElse" class="input-message"></textarea>
 							</div>
 							<div>
-								<input type="submit" value="Send Request" class="button-primary form-submit">
+								<input type="submit" value="Send Request" class="button button-primary form-submit">
 							</div>
 						</form>
 					
@@ -271,7 +275,6 @@
 						<li><a href="#">Instagram</a></li>
 					</ul>
 					<h4>10125 81 Avenue<br>Edmonton, AB<br>T6E 1W9</h4>
-				</div>
 				</div>
 
 			</div>
